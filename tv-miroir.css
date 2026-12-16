@@ -1,0 +1,43 @@
+body {
+    background-color: #fdbeca;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px 0;
+}
+
+.retour {
+    text-align: center;
+    font-weight: bold;
+    margin: 0 0 20px;
+}
+
+#titre {
+    width: 55%;
+    height: 180px;
+    margin: 0 auto 20px;
+    box-sizing: border-box;
+    background-color: #f90000;
+    border: 5px solid #008210;
+    color: #f7ff26;
+    font-size: 30px;
+    text-align: left;
+}
+
+.bloc {
+    width: 88%;
+    height: 160px;
+    margin: 0 auto 18px;
+    box-sizing: border-box;
+    border: 1px solid #f90000;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.bloc p {
+    margin: 0;
+}
+
+.jaune {
+    background-color: #f7ff26;
+}
