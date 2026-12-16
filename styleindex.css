@@ -1,0 +1,110 @@
+:root {
+  --fond: #0e1116;
+  --carte: rgba(255, 255, 255, 0.05);
+  --carte-survol: rgba(255, 255, 255, 0.10);
+  --bordure: rgba(255, 255, 255, 0.10);
+  --texte: #f2f4f8;
+  --texte-doux: #9aa4b2;
+  --accent: #6ea8ff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--texte);
+  background-color: var(--fond);
+  /* Image de fond : remplacez sio1.png par la vôtre (ou supprimez la ligne url) */
+  background-image:
+    linear-gradient(rgba(14, 17, 22, 0.85), rgba(14, 17, 22, 0.92)),
+    url("sio1.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 72px 24px 64px;
+}
+
+header { margin-bottom: 48px; }
+
+.etiquette {
+  display: inline-block;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.sous-titre {
+  margin-top: 14px;
+  color: var(--texte-doux);
+  font-size: 1.05rem;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.carte {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 14px;
+  color: inherit;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s, border-color 0.2s;
+}
+
+.carte:hover, .carte:focus-visible {
+  background: var(--carte-survol);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+  min-width: 2ch;
+}
+
+.texte { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.titre { font-weight: 600; font-size: 1.05rem; }
+.desc { font-size: 0.9rem; color: var(--texte-doux); }
+
+.fleche {
+  color: var(--texte-doux);
+  transition: transform 0.2s, color 0.2s;
+}
+.carte:hover .fleche { transform: translateX(4px); color: var(--accent); }
+
+footer {
+  margin-top: 56px;
+  font-size: 0.85rem;
+  color: var(--texte-doux);
+}
+
+@media (max-width: 520px) {
+  .page { padding-top: 48px; }
+}
