@@ -1,0 +1,61 @@
+body {
+    background-color: #fdbeca;
+    margin: 0;
+}
+
+.retour {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin: 0;
+    padding-top: 18px;
+}
+
+#titre,
+#image,
+#texte {
+    position: absolute;
+    width: 400px;
+    background-color: #f90000;
+    color: #f7ff26;
+    box-sizing: border-box;
+}
+
+/* Bloc 1 : titre, en haut à gauche */
+#titre {
+    top: 40px;
+    left: 0;
+    height: 300px;
+    display: flex;
+    align-items: center;
+}
+
+#titre h1 {
+    margin: 0;
+    font-size: 54px;
+}
+
+/* Bloc 2 : image, sous le titre */
+#image {
+    top: 440px;
+    left: 0;
+    height: 400px;
+    padding: 0 20px 20px 0;
+}
+
+#image img {
+    display: block;
+}
+
+/* Bloc 3 : texte, en haut à droite */
+#texte {
+    top: 40px;
+    right: 0;
+    height: 400px;
+    font-size: 28px;
+}
+
+#texte p {
+    margin: 0;
+    padding-top: 30px;
+}
